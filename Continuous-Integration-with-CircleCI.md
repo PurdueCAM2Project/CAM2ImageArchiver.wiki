@@ -39,9 +39,7 @@ Integrating CircleCI with a CAM2 project, it will be optimal if you generate an 
 
 (b). 
 
-1. 1. 1. 1.
-
-1. 1. 1. Generate an SSH key pair on your local machine (you can refer to the tutorial [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key))
+1. Generate an SSH key pair on your local machine (you can refer to the tutorial [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key))
 
 
 2. 

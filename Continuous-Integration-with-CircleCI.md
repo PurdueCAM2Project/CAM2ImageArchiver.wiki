@@ -65,5 +65,10 @@ Add the SSH key fingerprint to .circleci/config.yml in your project repository, 
 
 5.
 
-In the documentation generation script (`.circleci/generation-docs.sh` file), we specify that the circleci GitHub account pushed the changed documentation. Please refer to `.circleci/generation-docs.sh`
+In the documentation generation script (`.circleci/generation-docs.sh` file), we specify that the circleci GitHub account pushed the changed documentation. Please refer to `.circleci/generation-docs.sh` in CameraDatabaseAPI and CameraDatabaseClient for configuring account username and email.
+
+<img src="https://github.com/PurdueCAM2Project/CAM2ImageArchiver/blob/master/wikiImages/13.JPG" width="800">
+
+Add these environment variables in CircleCI `Build Settings->Environment Variables`.
+
 Now we have finished CircleCI integration with auto documentation generation!

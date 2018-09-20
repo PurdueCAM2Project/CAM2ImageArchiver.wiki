@@ -39,9 +39,9 @@ Integrating CircleCI with a CAM2 project, it will be optimal if you generate an 
 
 (b). 
 
-1.
+1. 1. 1. 1.
 
-Generate an SSH key pair on your local machine (you can refer to the tutorial [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key))
+1. 1. 1. Generate an SSH key pair on your local machine (you can refer to the tutorial [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#generating-a-new-ssh-key))
 
 
 2. 
@@ -58,9 +58,12 @@ Paste the private key to CircleCI in `PERMISSION->SSH Permissions`. For host nam
 
 4.
 
-<img src="https://github.com/PurdueCAM2Project/CAM2ImageArchiver/blob/master/wikiImages/11.JPG" width="800">
+<img src="https://github.com/PurdueCAM2Project/CAM2ImageArchiver/blob/master/wikiImages/11.png" width="800">
 
 
 Add the SSH key fingerprint to .circleci/config.yml in your project repository, so that circleci knows it should use this key.
 
+5.
+
+In the documentation generation script (`.circleci/generation-docs.sh` file), we specify that the circleci GitHub account pushed the changed documentation. Please refer to `.circleci/generation-docs.sh`
 Now we have finished CircleCI integration with auto documentation generation!

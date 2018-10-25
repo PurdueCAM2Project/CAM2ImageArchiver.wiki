@@ -24,5 +24,7 @@ Wrong URL, Website down, Camera get migrated to other place
 4. Remove directory if downloading failed for that specific camera
 
 ## Camera Handler
+In run(), each camera object will call a method named 'get_frame()' to download image. Each camera class has their own way of downloading. IP and NonIP camera use ImageParser which essentially read content from HTTP response. Stream camera use cv2.VideoCapture() to download frame. Detailed implementation can be viewed in StreamParser.py.
+
 
 
